@@ -152,6 +152,7 @@ export interface PageSection {
   bullets?: string[];
   subsections?: Subsection[];
   links?: InternalLink[];
+  sourceLinks?: Array<{ label: string; url: string }>;
   steps?: Array<{ heading: string; description: string }>;
   table?: DataTable;
 }
@@ -181,6 +182,7 @@ export interface SeoPageDefinition {
     eyebrow?: string;
     heading: string;
     lead: string;
+    officialGameLinkLabel?: string;
   };
   sections: PageSection[];
   faq?: FaqItem[];

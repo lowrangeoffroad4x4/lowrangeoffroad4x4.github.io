@@ -56,6 +56,16 @@ export function PageSections({ sections }: { sections: PageSection[] }) {
 
           {section.table ? <DataTable table={section.table} /> : null}
 
+          {section.sourceLinks?.length ? (
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+              {section.sourceLinks.map((source) => (
+                <li key={source.url}>
+                  <a className="underline underline-offset-4" href={source.url}>{source.label}</a>
+                </li>
+              ))}
+            </ul>
+          ) : null}
+
           {section.links?.length ? (
             <div className="mt-7 grid gap-4 sm:grid-cols-2">
               {section.links.map((link) => (

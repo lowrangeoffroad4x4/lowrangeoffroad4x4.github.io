@@ -28,6 +28,11 @@ export function FixedTemplateInner({page}:{page:SeoPageDefinition}){
         {page.hero.eyebrow?<p className="eyebrow">{page.hero.eyebrow}</p>:null}
         <h1>{page.hero.heading}</h1>
         <p className="mt-6 max-w-3xl text-lg leading-8">{page.hero.lead}</p>
+        {page.hero.officialGameLinkLabel && siteConfig.game.officialUrl ? (
+          <a className="button-secondary mt-4" href={siteConfig.game.officialUrl}>
+            {page.hero.officialGameLinkLabel}
+          </a>
+        ) : null}
       </section>
       <NativeAdSlot/>
       <PageSections sections={page.sections.filter(s=>Boolean(s.heading?.trim()))}/>

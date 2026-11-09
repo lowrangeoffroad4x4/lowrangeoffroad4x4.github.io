@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState, type KeyboardEvent } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteConfig } from "@/config/site";
@@ -14,11 +14,21 @@ import { isFixedTemplate } from "@/lib/fixed-template/mode";
 export function FixedTemplateHeader({ links }: { links: InternalLink[] }) {
   const pathname = usePathname() || "/";
   const [expanded, setExpanded] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
   if (!isFixedTemplate()) return null;
   const isHome = pathname.replace(/\/+$/, "") === "";
+
+  function closeOnEscape(event: KeyboardEvent<HTMLElement>) {
+    if (event.key !== "Escape" || !expanded) return;
+    event.preventDefault();
+    setExpanded(false);
+    toggleRef.current?.focus();
+  }
+
   const nav = (
     <>
       <button
+        ref={toggleRef}
         type="button"
         className="yorich-mobile-nav-toggle"
         aria-label={expanded ? "Close menu" : "Open menu"}
@@ -42,15 +52,15 @@ export function FixedTemplateHeader({ links }: { links: InternalLink[] }) {
     </>
   );
   const brand = (
-    <Link className="brand yorich-brand" href="/" aria-label="Low Range Offroad 4x4 home">
+    <Link className="brand yorich-brand" href="/" aria-label="Low Range Offroad 4x4 home" onClick={() => setExpanded(false)}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img className="brand-logo" alt={siteConfig.assets.logoAlt ?? "Low Range logo"} src={assetPath(siteConfig.assets.logo)} />
       <strong>{siteConfig.game.name || siteConfig.shortName}</strong>
     </Link>
   );
   return isHome ? (
-    <header className="top yorich-fixed-header"><div className="wrap top-inner yorich-header-row">{brand}{nav}</div></header>
+    <header className="top yorich-fixed-header" onKeyDown={closeOnEscape}><div className="wrap top-inner yorich-header-row">{brand}{nav}</div></header>
   ) : (
-    <header className="template-inner-header yorich-fixed-header"><div className="template-inner-row yorich-header-row">{brand}{nav}</div></header>
+    <header className="template-inner-header yorich-fixed-header" onKeyDown={closeOnEscape}><div className="template-inner-row yorich-header-row">{brand}{nav}</div></header>
   );
 }

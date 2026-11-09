@@ -676,5 +676,339 @@
       "controls"
     ],
     "lastReviewed": "2026-11-05"
+  },
+  {
+    "enabled": true,
+    "slug": "tutorial",
+    "pageType": "guide",
+    "navLabel": "Tutorial",
+    "title": "Low Range Offroad 4x4 Tutorial for Beginners",
+    "description": "Start Low Range Offroad 4x4 on Roblox. Learn how to read mud, rocks, roots and water, plan around fuel checkpoints, and recover when your truck gets stuck.",
+    "navVisible": true,
+    "hero": {
+      "eyebrow": "First trail guide",
+      "heading": "Low Range: Offroad 4x4 Tutorial for Beginners",
+      "lead": "Start with one goal: finish a trail without rushing it. Open Low Range on Roblox, get comfortable moving and stopping, and look for a path your truck can hold through each obstacle. Check your fuel before the next hard section and keep an eye out for a way back if your first line fails.",
+      "officialGameLinkLabel": "Open the official Roblox experience"
+    },
+    "sections": [
+      {
+        "id": "quick-start",
+        "heading": "Quick Start: What to Do First",
+        "intro": "Open the Roblox experience by MTBAce Studios and use a keyboard and mouse or a controller. This walkthrough follows the mechanics the developer describes on Roblox, checked November 9, 2026. Use the prompts in your current game for the exact controls.",
+        "steps": [
+          {
+            "heading": "Get moving and stop on easy ground",
+            "description": "On a relatively level stretch, move the truck a short distance, then bring it to a stop. Practice a gentle turn and try backing up. If you cannot do those things reliably yet, sort out your input before the first hill. You want to be able to stop where you choose, not wherever the obstacle stops you."
+          },
+          {
+            "heading": "Pick a line before you climb",
+            "description": "A line is the path you want your tires to take. Look past the first bump and find the ground you want to reach on the other side. If the straightest path runs into a deep rut or a ledge, look for a smoother approach within the trail. Give yourself room to line up while the truck is still on easy ground."
+          },
+          {
+            "heading": "Check the next stretch before committing",
+            "description": "Look at your fuel, decide whether the next obstacle calls for low range, and spot somewhere you can stop after clearing it. If you're driving with friends, let the lead truck clear the obstacle before following. Watching where its wheels slip can tell you where to aim, and leaving room gives it a way to back out."
+          }
+        ],
+        "links": [
+          {
+            "slug": "controls",
+            "label": "Check supported controls",
+            "description": "See what the developer confirms for keyboard, mouse and controller."
+          }
+        ]
+      },
+      {
+        "id": "read-the-trail",
+        "heading": "How to Read the Trail",
+        "intro": "Each stage is a trail from start to finish. The developer identifies mud, roots, rock and water as surfaces that affect grip and climbing. These are approaches to try when you see them; the shape of the obstacle matters more than its name.",
+        "subsections": [
+          {
+            "heading": "Mud: look at the ruts, not just the route",
+            "paragraphs": [
+              "Passing trucks deepen mud ruts for everyone in the server. A track that another driver got through earlier can be more difficult by the time you reach it. Take a look at the exit before following those tire marks; getting into the rut may be easier than climbing back out.",
+              "Try a shallower line if one is available inside the trail. If the wheels keep turning but the truck barely moves, ease off and reassess. If you have room to back out, change where the tires enter the mud before trying the same crossing again."
+            ]
+          },
+          {
+            "heading": "Rocks: set the approach before the ledge",
+            "paragraphs": [
+              "Look for a route across the whole rock section, including the place where the tires come back down. If you concentrate on getting the front tires over the first ledge, you can end up with the back of the truck out of position for the next one.",
+              "Try approaching slowly in low range so you have time to see whether the tires climb or slip. If the line does not work, reposition on easier ground instead of turning sharply while you are halfway over the obstacle."
+            ]
+          },
+          {
+            "heading": "Roots: plan where the rear tires will go",
+            "paragraphs": [
+              "A root crossing the trail can interrupt an otherwise smooth climb. Look for the smaller step and aim your tires before reaching it. Once the front tires are over, keep watching your line until the rear tires clear it too.",
+              "On a stretch with several roots, leave room to straighten the truck between steps. If you lose progress at one root, work out whether the truck needs a different approach or a setup change before adding throttle."
+            ]
+          },
+          {
+            "heading": "Water: choose an exit from the bank",
+            "paragraphs": [
+              "Before entering, look across and pick a bank the truck can approach without a sharp turn at the end. If one route ends at a steep lip and another ends at a gentler exit, inspect the second route first.",
+              "Try a steady approach with room to correct the steering. If you cannot see where you will get out, pause on the approach and inspect the crossing from another angle. The official description confirms that water affects grip; it does not establish a safe depth for every truck."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fuel-and-setup",
+        "heading": "Fuel, Checkpoints and Truck Setup",
+        "paragraphs": [
+          "The developer says 4WD uses more fuel. Fuel caches along the trail refill your tank and also serve as checkpoints. Check your fuel when you reach a cache, then look at the terrain ahead. On a difficult stretch, grip can be worth the extra fuel. On easier ground, reassess rather than keeping the same setup by habit.",
+          "When a section calls for more control, the game gives you three setup options the developer specifically mentions: lowering tire pressure, locking the differentials and shifting into low range. Decide which problem you are trying to solve. If you cannot approach a ledge slowly enough to place the tires, start by trying low range. If you are already crawling and losing grip on a soft section, inspect your tire line and consider a traction change.",
+          "When practicing on easy ground, change one thing at a time. If you change the line, tire pressure and gearing at once, you will not know which change helped. Carry that same habit into the next run: repeat an obstacle with a better line and see whether you still need the same setup."
+        ],
+        "links": [
+          {
+            "slug": "truck-setup",
+            "label": "Choose a setup for rough ground",
+            "description": "Understand when tire pressure, diff locks and low range are useful."
+        },
+        {
+          "slug": "trucks",
+          "label": "Find a truck for your first trail",
+          "description": "Browse the free roster and learn how the Garage groups available vehicles."
+          }
+        ]
+      },
+      {
+        "id": "when-stuck",
+        "heading": "What to Do When You Get Stuck",
+        "paragraphs": [
+          "First check whether the truck can roll back onto firmer ground. If it can, back out and pick a different line rather than spending more fuel repeating the same attempt. If the truck cannot move under its own power, look in the direction you need to pull it. The developer confirms trees and friends’ trucks as winch anchors. Choose an available anchor that helps you get back to drivable ground.",
+          "After the pull, stop somewhere you can steer and check what trapped you. If you came out of a deep rut, do not steer straight back into it. If a rock ledge stopped the truck, look for a lower step or a straighter approach. In a group, let the recovered truck clear the exit before the next driver attempts the same line."
+        ],
+        "bullets": [
+          "Before moving: practice stopping and backing up with your chosen input.",
+          "Before an obstacle: pick an exit and decide where the tires should go.",
+          "At a fuel cache: refill and check what the next section asks of the truck.",
+          "After getting stuck: change the approach before you try again."
+        ],
+        "links": [
+          {
+            "slug": "winch-guide",
+            "label": "Plan a winch recovery",
+            "description": "Read how anchor choice and pull direction fit together."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I play Low Range: Offroad 4x4 by myself?",
+        "answer": "Yes. The developer describes both solo and group play. On a solo run, look for a tree the winch can attach to before driving into a section with no easy way back."
+      },
+      {
+        "question": "Why did my truck get stuck where my friend just crossed?",
+        "answer": "Mud ruts deepen with traffic across the server, so the same line may be harder by the time you reach it. Watch where the previous truck slowed down, then inspect whether a shallower path is available."
+      },
+      {
+        "question": "Do I need to leave 4WD on for the entire trail?",
+        "answer": "The game description confirms that 4WD burns more fuel. Use traction where the ground calls for it and check your fuel at the next cache. There is no single setting that this guide can prescribe for every stage."
+      },
+      {
+        "question": "What happens at a fuel cache?",
+        "answer": "The developer describes trail fuel caches as both refills and checkpoints. Use them to take stock of the run; the description does not specify the restart behavior for every kind of failure."
+      },
+      {
+        "question": "Can I follow this tutorial with a controller?",
+        "answer": "Yes. Roblox lists controller support for this experience. Follow the prompts for your device rather than using a keyboard key from someone else's walkthrough."
+      }
+    ],
+    "lastReviewed": "2026-11-09"
+  },
+  {
+    "enabled": true,
+    "slug": "trucks",
+    "pageType": "database",
+    "navLabel": "Trucks",
+    "title": "Low Range Offroad 4x4 Trucks: Garage & Game Passes",
+    "description": "Browse Low Range Offroad 4x4 trucks on Roblox, including the free roster, 78 Troopy, GU Patrol, and Supporter Edition. Learn how to choose a trail truck.",
+    "navVisible": true,
+    "hero": {
+      "eyebrow": "Roblox vehicle guide · Updated November 9, 2026",
+      "heading": "Low Range: Offroad 4x4 Trucks Guide",
+      "lead": "Start in the Garage's Free section if you want a truck without spending Robux. Early gameplay showed the LC80 Overlander, D-Max, Discovery II, Hilux Dual Cab and Patrol GQ as free choices. Newer update reports cover the paid GU Patrol and 78 Troopy, with the Troopy also listed as part of Supporter Edition.",
+      "officialGameLinkLabel": "Open Low Range on Roblox"
+    },
+    "sections": [
+      {
+        "id": "truck-roster",
+        "heading": "Low Range Offroad 4x4 Truck Roster",
+        "intro": "The table below covers the five trucks shown as free in early-access gameplay documented on November 5, 2026. The Garage arrived after that truck picker footage. If a name or its availability has changed since then, use the Free section in your current session to see what you can drive today.",
+        "table": {
+          "caption": "Free trucks shown in the early-access truck picker",
+          "columns": [
+            "Truck",
+            "Access shown"
+          ],
+          "rows": [
+            [
+              "LC80 Overlander",
+              "Free in the earlier truck picker"
+            ],
+            [
+              "D-Max",
+              "Free in the earlier truck picker"
+            ],
+            [
+              "Discovery II",
+              "Free in the earlier truck picker"
+            ],
+            [
+              "Hilux Dual Cab",
+              "Free in the earlier truck picker"
+            ],
+            [
+              "Patrol GQ",
+              "Free in the earlier truck picker. This is a different entry from the paid GU Patrol."
+            ]
+          ]
+        },
+        "paragraphs": [
+          "The same footage showed two locked trucks: the FJ40 Land Cruiser marked for supporters and the Patrol GU marked for a pass. The newer pass listing calls the latter GU Patrol. If you are looking for the free Patrol, check the GQ label before opening a purchase prompt.",
+          "The old picker did not show the 78 Troopy. Its arrival was covered in a later update, so an older seven-truck list will leave it out. The free roster above and the paid options below come from different snapshots of early access. Use them to identify the names you see in the Garage, where your account's actual access is shown."
+        ],
+        "sourceLinks": [
+          {
+            "label": "Early truck picker coverage",
+          "url": "https://games.resuhive.com/low-range-offroad-4x4/guide"
+          }
+        ]
+      },
+      {
+        "id": "garage-and-game-passes",
+        "heading": "Garage, Game Passes and Unlocks",
+        "intro": "The Garage update replaced the older truck picker with a larger preview and three groups: Free, Owned and Locked. It also introduced paint that saves separately for each truck. Check the Garage grouping before comparing vehicles, since it tells you which ones you can use on your account.",
+        "table": {
+          "caption": "Roblox passes listed by RoStats, checked November 9, 2026",
+          "columns": [
+            "Game pass",
+            "Listed price",
+            "Truck or access"
+          ],
+          "rows": [
+            [
+              "GU Patrol",
+              "350 Robux",
+              "Separate pass for the GU Patrol, shown as Patrol GU in older footage."
+            ],
+            [
+              "78 Troopy",
+              "350 Robux",
+              "Standalone Troopy pass. The update announcement also lists the truck in Supporter Edition."
+            ],
+            [
+              "Supporter Edition",
+              "650 Robux",
+              "The newer announcement includes the 78 Troopy. Earlier footage showed the FJ40 Land Cruiser as a supporter vehicle."
+            ]
+          ]
+        },
+        "subsections": [
+          {
+            "heading": "How to find a truck you can drive",
+            "paragraphs": [
+              "Open the experience and look for Garage from the game menu. Start with Free if you are new, or check Owned if you already have access to a truck. Browse the previews for the exact model name, then use the selection prompt the game displays.",
+              "Use Locked to identify trucks you cannot currently select. If a truck prompts you to buy a pass, read the pass name before deciding. A similar-looking name in the Garage can refer to a different model, especially with the GQ and GU Patrol."
+            ]
+          },
+          {
+            "heading": "Which pass includes the 78 Troopy?",
+            "paragraphs": [
+              "The update announcement lists two ways to get the 78 Troopy: its own pass or Supporter Edition. If you already own Supporter Edition, check Owned before buying the standalone pass.",
+              "For the GU Patrol, RoStats lists a separate pass. Check the current Roblox store description before assuming a different pass includes it. The prices in the table are a dated reference, so use the purchase prompt to confirm the amount shown for your account."
+            ]
+          }
+        ],
+        "sourceLinks": [
+          {
+            "label": "Garage update and game pass listings",
+            "url": "https://rostats.io/games/10769969117"
+          }
+        ]
+      },
+      {
+        "id": "choose-a-truck",
+        "heading": "How to Choose a Truck for a Trail",
+        "intro": "Pick a truck you can drive predictably on the trail you want to finish. Pass prices tell you how a vehicle is offered. To compare the way two trucks drive, give them the same obstacle, line and setup so the results are useful.",
+        "subsections": [
+          {
+            "heading": "For a first run, set a baseline with a free truck",
+            "paragraphs": [
+              "Pick one of the available trucks and stick with it for a whole run. Notice how easily you can line up on a climb, stop before a ledge and back out of a bad approach. Those are more useful first-run notes than a finish time while you are still learning the stage.",
+              "If you want to compare two vehicles, use a short section you already understand. Try the same approach at a similar pace with the same gear and tire settings where available. Change one thing at a time. A smoother approach on your second run can make the second vehicle look better even if the truck made little difference."
+            ]
+          },
+          {
+            "heading": "On rocks and in mud, compare different things",
+            "paragraphs": [
+              "On rocks, look at how often you have to back up to set the line again. Try to clear one ledge without giving up a good approach to the next. On a tight section, note whether you can place the tires where you want while still leaving room to steer on the exit.",
+              "In mud, the game deepens the ruts as trucks pass through. The same line can be harder on a later attempt, which makes back-to-back truck tests uneven. Try a similar patch of ground if the first run leaves a deep rut. Watch for steady progress and whether the tires can climb out at the far end."
+            ]
+          }
+        ],
+        "links": [
+          {
+            "slug": "tutorial",
+            "label": "Plan your first trail run",
+            "description": "Practice choosing a line, managing fuel and clearing common obstacles."
+          }
+        ]
+      },
+      {
+        "id": "setup-fuel-recovery",
+        "heading": "Truck Setup, Fuel and Recovery",
+        "paragraphs": [
+          "Choosing a truck is a Garage decision. Setting it up is something you do for the ground in front of you. Roblox's game description lists lower tire pressure, differential locks and low range as options for rough sections. If a vehicle struggles on a particular climb, revisit the line and setup before judging the model on one attempt.",
+          "Fuel planning still matters when you switch trucks. The developer says using 4WD increases fuel use and that trail caches both refuel the truck and act as checkpoints. Use the cache to look ahead and decide where you need extra traction. Compare fuel across similar runs before attributing a difference to a particular truck.",
+          "For a group run, leave room behind the first truck so it can back out. If it cannot move under its own power, a tree or a friend's truck can act as a winch anchor. Think about the direction the pull needs to take before choosing where a friend should stop."
+        ],
+        "sourceLinks": [
+          {
+            "label": "Roblox's official gameplay description",
+            "url": "https://www.roblox.com/games/88131802740480/Low-Range-Offroad-4x4"
+          }
+        ],
+        "links": [
+          {
+            "slug": "truck-setup",
+            "label": "Choose your trail setup",
+            "description": "See when low range, tire pressure and differential locks help."
+          },
+          {
+            "slug": "winch-guide",
+            "label": "Plan a winch recovery",
+            "description": "Choose an anchor and pull direction when your truck gets stuck."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which trucks are free in Low Range: Offroad 4x4?",
+        "answer": "Earlier gameplay showed the LC80 Overlander, D-Max, Discovery II, Hilux Dual Cab and Patrol GQ as free. Check the Free group in the Garage for the lineup available in your current build."
+      },
+      {
+        "question": "How do I get the 78 Troopy?",
+        "answer": "The update announcement lists a standalone 78 Troopy game pass and says Supporter Edition includes the truck. If you have Supporter Edition already, look in Owned before purchasing."
+      },
+      {
+        "question": "Are the Patrol GQ and GU Patrol the same truck?",
+        "answer": "They are separate entries. The older picker showed the Patrol GQ as free and the Patrol GU as locked. The pass listing uses the name GU Patrol."
+      },
+      {
+        "question": "How do I find the FJ40 Land Cruiser?",
+        "answer": "Earlier footage showed the FJ40 Land Cruiser with a Supporter label. Look for that vehicle in the current Garage and check the Supporter Edition description for current access."
+      },
+      {
+        "question": "Does the Garage save a different color for each truck?",
+        "answer": "Yes. The Garage update says each truck remembers its own paint color, so switching between trucks should keep the color you chose for each one."
+      }
+    ],
+    "lastReviewed": "2026-11-09"
   }
 ]
